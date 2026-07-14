@@ -1,0 +1,97 @@
+
+*{
+        font:20px Cooper Black;
+}.login{
+   width: 350px;
+    padding: 30px;
+    border-radius: 15px;
+
+    background-image: url("pawel-czerwinski-1A_dO4TFKgM-unsplash.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+}.contianer{
+    width: 520px;
+    height: 750px;
+    background-image:url('pawel-czerwinski-1A_dO4TFKgM-unsplash.jpg') ;
+    filter:opacity(80%);
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* أفقي */
+    align-items: center;
+    border:12px solid rgb(0, 0, 0); 
+    border-radius: 20px;    /* رأسي */
+    margin-left: 470px;
+    position: relative;
+    bottom:40px;
+}
+.title{
+    margin-right:44px;
+   text-align: center;
+   color:beige;
+   font-size:30px;
+   font-style:oblique;
+}.username,.password{
+    width:338px;
+height:25px;
+border-radius: 12px;}.username:hover{
+width:390px;
+height:34px;
+    
+}.password:hover{
+width:390px;
+height:34px;
+    
+}
+.imguser{
+    width:20px;
+    height:20px;
+    margin-left:300px;
+    position:relative;
+    top:-20px;
+    
+}.username:focus + .imguser{
+    visibility: hidden;
+}.imgpass{
+ width:19px;
+    height:19px;
+    margin-left:300px;
+    position:relative;
+    top:-20px;
+
+}.forget{
+    
+    margin-left: 250px;
+    position: relative;
+    bottom:10px;
+        font:20px Cooper Black;
+   
+}.forget1{
+   margin-right:230px;
+   position: relative;
+   top:20px;
+     font:17px Cooper Black;
+    
+   
+}.remmber{
+     position:relative;
+    left:-40px;
+    bottom:-2px;
+      font:17px Cooper Black;
+
+}button{
+    position:relative;
+    left:20px;
+    margin-right:44px;
+    font:17px Cooper Black;
+    width:70px;
+height:25px;
+border-radius: 20px;
+}.Dont{
+     text-align:right;
+     font:21px Cooper Black;
+
+}input .label{
+    align-items:start;  
+}
