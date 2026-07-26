@@ -1,5 +1,24 @@
-Title:
-Responsive Login Form
-Description:
-A simple and responsive login page built using HTML and CSS. It includes username and password fields, icons inside the inputs, a "Remember Me" option, and a modern dark-themed design.
-Skills: HTML CSS Flexbox Responsive Design
+## Login Form
+
+A clean and responsive login form built using HTML and CSS.
+
+### Features
+
+* Responsive design
+* Username/Email and Password input fields
+* Remember Me checkbox
+* Forgot Password link
+* Login button
+* Sign Up link
+* Clean and modern user interface
+
+### Technologies Used
+
+* HTML5
+* CSS3
+* Flexbox
+* Responsive Design
+
+### Preview
+
+(Add screenshot of the project here)
